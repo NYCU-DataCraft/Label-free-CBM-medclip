@@ -1,0 +1,14 @@
+airspace opacity
+cardiomegaly
+lung lesion
+lung opacity
+edema
+consolidation
+pneumonia
+atelectasis
+pneumothorax
+pleural effusion
+pleural other
+fracture
+support devices
+no finding
